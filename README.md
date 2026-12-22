@@ -2,8 +2,19 @@
 
 I'm a security-focused systems engineer and independent researcher in Austin, Texas. I've spent 11+ years building and securing cloud infrastructure, healthcare applications, and AI systems.
 
-- **AI security** · I built a policy layer with Open Policy Agent and Rego that checks every model and tool call in a healthcare AI workflow. Each agent can use only the tools its policy allows.
-- **Open source** · I [contributed a fix to CBOMkit Theia](https://github.com/cbomkit/cbomkit-theia/pull/260) so its scanner can identify post-quantum keys in PEM files without exposing private key material.
+In healthcare AI, I built a policy layer with Open Policy Agent and Rego that checks every model and tool call against each agent's permissions.
+
+## Open Source Contributions
+
+**[CBOMkit Theia](https://github.com/cbomkit/cbomkit-theia) · Post-Quantum Cryptography Alliance (Linux Foundation)**
+
+I extended the scanner that inventories cryptographic assets in container images. Three merged changes improved what appears in the cryptography bill of materials (CBOM).
+
+| Contribution | What changed |
+| --- | --- |
+| [Post-quantum key identification](https://github.com/cbomkit/cbomkit-theia/pull/260) | The scanner now identifies ML-KEM, ML-DSA, and SLH-DSA keys in PEM files without exposing private key material. |
+| [Certificate inventory](https://github.com/cbomkit/cbomkit-theia/pull/254) | Certificates remain in the CBOM even when the parser doesn’t recognize their algorithms. |
+| [Ed25519 support](https://github.com/cbomkit/cbomkit-theia/pull/251) | The scanner now handles Ed25519 public keys passed by value in Go. |
 
 ## Current research
 
