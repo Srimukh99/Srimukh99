@@ -1,6 +1,11 @@
 # Srimukh Yerneni
 
-I'm an independent researcher in Austin, Texas. I study what happens when software runs in real environments. My current work asks a practical question about post-quantum cryptography.
+I'm a security-focused systems engineer and independent researcher in Austin, Texas. I've spent 11+ years building and securing cloud infrastructure, healthcare applications, and AI systems.
+
+- **AI security** · I built a policy layer with Open Policy Agent and Rego that checks every model and tool call in a healthcare AI workflow. Each agent can use only the tools its policy allows.
+- **Open source** · I [contributed a fix to CBOMkit Theia](https://github.com/cbomkit/cbomkit-theia/pull/260) so its scanner can identify post-quantum keys in PEM files without exposing private key material.
+
+## Current research
 
 **If a container image ships with a library that supports post-quantum key exchange, will its server actually use it?**
 
